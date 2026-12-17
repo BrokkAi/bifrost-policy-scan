@@ -44,7 +44,7 @@ compatibility.
 an exact tag when a gate has to stay reproducible:
 
 ```yaml
-      - uses: BrokkAi/bifrost-policy-scan@v0.17.1
+      - uses: BrokkAi/bifrost-policy-scan@v0.17.2
 ```
 
 The pinned example names the release this copy of the action was published
